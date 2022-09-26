@@ -23,6 +23,7 @@ Another quick 1 hour self test to see what i can manage (includes documentation 
 `Which do you want your 0?`
 
 the position of your counter is in a list format index so top left =0 bottom right = 8 
+
 The computer is "X" and you are "0"
 
 to improve on:
